@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+out/
+
+# Local lead submissions & env files
+data/
+.env*.local
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
